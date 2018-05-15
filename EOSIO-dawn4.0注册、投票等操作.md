@@ -51,3 +51,10 @@ $./cleos system delegatebw voter voter '25000000.0000 EOS' '25000000.0000 EOS' -
 ```
 $./cleos system voteproducer prods voter bp1
 ```
+
+**查询余额**
+```
+$./cleos get currency balance eosio.token voter
+```
+
+### 当票数超过150M的时候，才可以产块
