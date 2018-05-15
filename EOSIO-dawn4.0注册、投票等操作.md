@@ -53,6 +53,7 @@ $./cleos push action eosio.token issue '{"to":"voter","quantity":"100000000.0000
 $./cleos system regproducer bp1 EOS6BQEU1SSJvJJpHi5YoaWdtAJxLbKkD8xSVT7Xyk9jBebnaXQgk
 ```
 ### 8.锁定代币，换取票数
+投票之前必须先换取票数
 ```
 $./cleos system delegatebw voter voter '25000000.0000 EOS' '25000000.0000 EOS' --transfer
 ```
