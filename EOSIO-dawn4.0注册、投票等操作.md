@@ -21,12 +21,12 @@ $./cleos set contract eosio.token ../../contracts/eosio.token/ -p eosio.token
 
 ### 4.创建账户，获得代币
 ```
-$./cleos create account eosio voter EOS8cMSi7eiGXC8oWcNfYFf83BRToBoKS4Dp46ERA6Hkb1cCwMn42 EOS8cMSi7eiGXC8oWcNfYFf83BRToBoKS4Dp46ERA6Hkb1cCwMn42
+$./cleos create account eosio bp1 EOS8cMSi7eiGXC8oWcNfYFf83BRToBoKS4Dp46ERA6Hkb1cCwMn42 EOS8cMSi7eiGXC8oWcNfYFf83BRToBoKS4Dp46ERA6Hkb1cCwMn42
 ```
 **给voter发布eos币**
 ```
 $./cleos push action eosio.token create '{"issuer":"eosio", "maximum_supply": "100000000000.0000 EOS", "can_freeze": 0, "can_recall": 0, "can_whitelist": 0}' -p eosio.token
-$./cleos push action eosio.token issue '{"to":"voter","quantity":"100000000.0000 EOS","memo":"issue"}' -p eosio
+$./cleos push action eosio.token issue '{"to":"bp1","quantity":"100000000.0000 EOS","memo":"issue"}' -p eosio
 ```
 ```
 $./cleos set contract eosio ../../contracts/eosio.system -p eosio
@@ -42,11 +42,11 @@ account voter has insufficient ram bytes; needs 2996 has 0
 
 **可以用newaccount 创建账户**
 ```
-$./cleos  system newaccount eosio bp1 EOS8cMSi7eiGXC8oWcNfYFf83BRToBoKS4Dp46ERA6Hkb1cCwMn42  EOS8cMSi7eiGXC8oWcNfYFf83BRToBoKS4Dp46ERA6Hkb1cCwMn42  --stake-net '50.00 EOS' --stake-cpu '50.00 EOS'
+$./cleos  system newaccount eosio voter EOS8cMSi7eiGXC8oWcNfYFf83BRToBoKS4Dp46ERA6Hkb1cCwMn42  EOS8cMSi7eiGXC8oWcNfYFf83BRToBoKS4Dp46ERA6Hkb1cCwMn42  --stake-net '50.00 EOS' --stake-cpu '50.00 EOS'
 ```
 ### 6.给bp1发布bp1币
 ```
-$./cleos push action eosio.token issue '{"to":"bp1","quantity":"10000000000.0000 EOS","memo":"issue"}' -p eosio
+$./cleos push action eosio.token issue '{"to":"voter","quantity":"10000000000.0000 EOS","memo":"issue"}' -p eosio
 ```
 ### 7.注册bp
 ```
