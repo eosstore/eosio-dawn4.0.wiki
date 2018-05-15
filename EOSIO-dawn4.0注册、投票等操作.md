@@ -50,7 +50,7 @@ $./cleos push action eosio.token issue '{"to":"voter","quantity":"10000000000.00
 ```
 ### 7.注册bp
 ```
-$./cleos system regproducer bp1 EOS6BQEU1SSJvJJpHi5YoaWdtAJxLbKkD8xSVT7Xyk9jBebnaXQgk
+$./cleos system regproducer bp1 EOS8cMSi7eiGXC8oWcNfYFf83BRToBoKS4Dp46ERA6Hkb1cCwMn42
 ```
 ### 8.锁定代币，换取票数
 投票之前必须先换取票数
