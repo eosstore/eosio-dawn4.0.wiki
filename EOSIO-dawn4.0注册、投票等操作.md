@@ -71,6 +71,6 @@ $./cleos get currency balance eosio.token voter
 ### 10.解锁eos
 解锁的时候要注意：数量不能大于之前锁定的数量
 ```
-./cleos system undelegatebw voter voter '5000000.0000 EOS' '5000000.0000 EOS'
+$./cleos system undelegatebw voter voter '5000000.0000 EOS' '5000000.0000 EOS'
 ```
 
