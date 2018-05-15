@@ -69,6 +69,7 @@ Subcommands:
 ```
 ./cleos system  -h
 ```
+```
 ERROR: RequiredError: Subcommand required
 Send eosio.system contract action to the blockchain.
 Usage: ./cleos system SUBCOMMAND
