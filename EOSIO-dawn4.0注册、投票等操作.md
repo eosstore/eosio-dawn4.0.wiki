@@ -5,7 +5,7 @@ $./cleos wallet unlock --password  PW5KHHECv4bJxXsLocmsSnkdMvMBood5Tnd3KYmWEySfn
 ```
 ### 2.部署eosio合约
 
-系统部署合约之前都需要部署一个bios合约，这次我们还部署了一个eosio.system合约。
+系统部署合约之前都需要部署一个bios合约
 ```
 $./cleos set contract eosio ../../contracts/eosio.bios -p eosio
 ```
@@ -15,24 +15,31 @@ $./cleos wallet import 5JkgLHjSHmT8pWD5vKfH6vjW5jRtekx37rqZpbwF2Au251xqT41
 $./cleos create account eosio eosio.token EOS8cMSi7eiGXC8oWcNfYFf83BRToBoKS4Dp46ERA6Hkb1cCwMn42 
 EOS8cMSi7eiGXC8oWcNfYFf83BRToBoKS4Dp46ERA6Hkb1cCwMn42
 ```
+部署eosio.token合约
 ```
 $./cleos set contract eosio.token ../../contracts/eosio.token/ -p eosio.token
 ```
-### 4.创建账户，部署 eosio.system合约
+创建代币的发布者
 ```
-$./cleos create account eosio bp1 EOS8cMSi7eiGXC8oWcNfYFf83BRToBoKS4Dp46ERA6Hkb1cCwMn42 EOS8cMSi7eiGXC8oWcNfYFf83BRToBoKS4Dp46ERA6Hkb1cCwMn42
+$./cleos push action eosio.token create '{"issuer":"eosio", "maximum_supply": "1000000000.0000 EOS", "can_freeze": 0, "can_recall": 0, "can_whitelist": 0}' -p eosio.token
 ```
+### 4.部署 eosio.system合约
 ```
 $./cleos set contract eosio ../../contracts/eosio.system -p eosio
 ```
-必须是先操作create 然后才能够部署合约成功,而且这种方式只能创建一次账户
+eosio.system 合约必须在create之后部署。
 
-如果第二次用这种方式创建失败，报错：
+### 4.创建账户，部署 eosio.system合约
 ```
+$./cleos create account eosio bp1 EOS8cMSi7eiGXC8oWcNfYFf83BRToBoKS4Dp46ERA6Hkb1cCwMn42 EOS8cMSi7eiGXC8oWcNfYFf83BRToBoKS4Dp46ERA6Hkb1cCwMn42
+
 Error 3080001: account using more than allotted RAM usage
 Error Details:
 account voter has insufficient ram bytes; needs 2996 has 0
 ```
+
+**部署eosio.system合约之后，不可以通过上面的方式创建合约**
+
 **可以用newaccount 创建账户**
 ```
 $./cleos  system newaccount eosio voter EOS8cMSi7eiGXC8oWcNfYFf83BRToBoKS4Dp46ERA6Hkb1cCwMn42  EOS8cMSi7eiGXC8oWcNfYFf83BRToBoKS4Dp46ERA6Hkb1cCwMn42  --stake-net '50.00 EOS' --stake-cpu '50.00 EOS'
