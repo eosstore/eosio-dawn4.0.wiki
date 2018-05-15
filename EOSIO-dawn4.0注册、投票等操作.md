@@ -66,7 +66,7 @@ $./cleos system voteproducer prods voter bp1
 ```
 $./cleos get currency balance eosio.token voter
 ```
-### 当票数超过150M的时候，才可以产块
+** 当票数超过150M的时候，才可以产块(目前我这操作出块的时候，节点阻塞无法继续运行)**
 
 ### 10.解锁eos
 解锁的时候要注意：数量不能大于之前锁定的数量
