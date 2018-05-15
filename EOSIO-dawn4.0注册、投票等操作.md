@@ -66,5 +66,11 @@ $./cleos system voteproducer prods voter bp1
 ```
 $./cleos get currency balance eosio.token voter
 ```
-
 ### 当票数超过150M的时候，才可以产块
+
+### 10.解锁eos
+解锁的时候要注意：数量不能大于之前锁定的数量
+```
+./cleos system undelegatebw voter voter '5000000.0000 EOS' '5000000.0000 EOS'
+```
+
