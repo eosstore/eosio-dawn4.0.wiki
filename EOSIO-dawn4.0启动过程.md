@@ -66,6 +66,7 @@ Subcommands:
   cancel                      Cancel proposed transaction
   exec                        Execute proposed transaction
 ```
+system 命令主要是把eosio.system合约的命令暴露出来，可以直接运行，但是在运行之前也是需要部署eosio.system合约的。
 ```
 ./cleos system  -h
 ```
