@@ -44,7 +44,7 @@ account voter has insufficient ram bytes; needs 2996 has 0
 ```
 $./cleos  system newaccount eosio voter EOS8cMSi7eiGXC8oWcNfYFf83BRToBoKS4Dp46ERA6Hkb1cCwMn42  EOS8cMSi7eiGXC8oWcNfYFf83BRToBoKS4Dp46ERA6Hkb1cCwMn42  --stake-net '50.00 EOS' --stake-cpu '50.00 EOS'
 ```
-### 6.给bp1和voter发布eos币
+### 6.给voter发布eos币
 ```
 $./cleos push action eosio.token issue '{"to":"voter","quantity":"100000000.0000 EOS","memo":"issue"}' -p eosio
 ```
