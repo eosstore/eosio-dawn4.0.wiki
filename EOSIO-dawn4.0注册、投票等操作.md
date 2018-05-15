@@ -18,11 +18,16 @@ EOS8cMSi7eiGXC8oWcNfYFf83BRToBoKS4Dp46ERA6Hkb1cCwMn42
 ```
 $./cleos set contract eosio.token ../../contracts/eosio.token/ -p eosio.token
 ```
-### 4.创建账户
+### 4.创建账户，部署 eosio.system合约
 ```
 $./cleos create account eosio bp1 EOS8cMSi7eiGXC8oWcNfYFf83BRToBoKS4Dp46ERA6Hkb1cCwMn42 EOS8cMSi7eiGXC8oWcNfYFf83BRToBoKS4Dp46ERA6Hkb1cCwMn42
 ```
-如果用这种方式创建失败，报错：
+```
+$./cleos set contract eosio ../../contracts/eosio.system -p eosio
+```
+必须是先操作create 然后才能够部署合约成功,而且这种方式只能创建一次账户
+
+如果第二次用这种方式创建失败，报错：
 ```
 Error 3080001: account using more than allotted RAM usage
 Error Details:
