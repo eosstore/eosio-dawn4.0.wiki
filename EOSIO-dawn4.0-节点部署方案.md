@@ -93,3 +93,6 @@ $./cleos system voteproducer prods voter bp2
 $./cleos system voteproducer prods voter1 bp2
 $./cleos system voteproducer prods voter2 bp2
 ```
+
+** 当票数超过150MEOS的时候，才可以产块**
+如果节点报错：没有对应私钥，请看第一步，把bp的私钥配置到config文件中。
