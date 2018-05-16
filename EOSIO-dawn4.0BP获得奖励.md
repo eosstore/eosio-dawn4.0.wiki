@@ -14,6 +14,9 @@ Thomas 视频讲解的链接：https://www.youtube.com/watch?v=vqVOqq__De0&featu
 
 
 每一个活跃的BP会有2%的票，所以他每天获得新的token数为318+400 = 718 new tokens/day。
+
 每一个备用节点会有0.75%的票数，所以每天获得新的token数为 150 tokens。
+
+![image](D:\工作文档\5.14-5.18\activeBP.png)
 
 
