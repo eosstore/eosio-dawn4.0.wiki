@@ -18,6 +18,8 @@ bp2：
 private-key = ["EOS5JaXkrizggfLXoQ5qACvZJVCheJdR3ipKJk6pnF7o5N5uaseMP","5KZeRRaMw5QpWvwSpRxCK1ib3UyqZaQ6mDLdmJRZMvuQk72P6KJ"]
 ```
 
+***
+
 ### 2.创建钱包
 ```
 $./cleos wallet create PW5KHHECv4bJxXsLocmsSnkdMvMBood5Tnd3KYmWEySfnvY1bqe9b
@@ -94,6 +96,6 @@ $./cleos system voteproducer prods voter1 bp2
 $./cleos system voteproducer prods voter2 bp2
 ```
 
-** 当票数超过150MEOS的时候，才可以产块**
+**当票数超过150MEOS的时候，才可以产块**
 
 如果节点报错：没有对应私钥，请看第一步，把bp的私钥配置到config文件中。
