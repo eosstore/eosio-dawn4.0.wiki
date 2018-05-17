@@ -51,6 +51,8 @@ $./cleos get table eosio  voter userres
 如果资源不足可以通过buyram命令买资源
 ```
 $./cleos system buyram voter voter '1000 EOS'
+或者
+$./cleos system buyram eosio voter '1000 EOS'
 ```
 ### 6.给voter发布eos币
 ```
