@@ -64,21 +64,21 @@ $./cleos set contract eosio ../../contracts/eosio.system -p eosio
 ```
 ### 8.创建投票账户
 ```
-$./cleos  system newaccount eosio voter EOS8cMSi7eiGXC8oWcNfYFf83BRToBoKS4Dp46ERA6Hkb1cCwMn42  EOS8cMSi7eiGXC8oWcNfYFf83BRToBoKS4Dp46ERA6Hkb1cCwMn42  --stake-net '50.00 EOS' --stake-cpu '50.00 EOS'
-$./cleos  system newaccount eosio voter1 EOS8cMSi7eiGXC8oWcNfYFf83BRToBoKS4Dp46ERA6Hkb1cCwMn42  EOS8cMSi7eiGXC8oWcNfYFf83BRToBoKS4Dp46ERA6Hkb1cCwMn42  --stake-net '50.00 EOS' --stake-cpu '50.00 EOS'
-$./cleos  system newaccount eosio voter2 EOS8cMSi7eiGXC8oWcNfYFf83BRToBoKS4Dp46ERA6Hkb1cCwMn42  EOS8cMSi7eiGXC8oWcNfYFf83BRToBoKS4Dp46ERA6Hkb1cCwMn42  --stake-net '50.00 EOS' --stake-cpu '50.00 EOS'
+$./cleos  system newaccount eosio voterabcdef1 EOS8cMSi7eiGXC8oWcNfYFf83BRToBoKS4Dp46ERA6Hkb1cCwMn42  EOS8cMSi7eiGXC8oWcNfYFf83BRToBoKS4Dp46ERA6Hkb1cCwMn42  --stake-net '50.00 EOS' --stake-cpu '50.00 EOS'
+$./cleos  system newaccount eosio voterabcdef2 EOS8cMSi7eiGXC8oWcNfYFf83BRToBoKS4Dp46ERA6Hkb1cCwMn42  EOS8cMSi7eiGXC8oWcNfYFf83BRToBoKS4Dp46ERA6Hkb1cCwMn42  --stake-net '50.00 EOS' --stake-cpu '50.00 EOS'
+$./cleos  system newaccount eosio voterabcdef3 EOS8cMSi7eiGXC8oWcNfYFf83BRToBoKS4Dp46ERA6Hkb1cCwMn42  EOS8cMSi7eiGXC8oWcNfYFf83BRToBoKS4Dp46ERA6Hkb1cCwMn42  --stake-net '50.00 EOS' --stake-cpu '50.00 EOS'
 ```
 ### 9.给账户发钱
 ```
-$./cleos push action eosio.token issue '{"to":"voter","quantity":"100000000.0000 EOS","memo":"issue"}' -p eosio
-$./cleos push action eosio.token issue '{"to":"voter1","quantity":"100000000.0000 EOS","memo":"issue"}' -p eosio
-$./cleos push action eosio.token issue '{"to":"voter2","quantity":"100000000.0000 EOS","memo":"issue"}' -p eosio
+$./cleos push action eosio.token issue '{"to":"voterabcdef1","quantity":"100000000.0000 EOS","memo":"issue"}' -p eosio
+$./cleos push action eosio.token issue '{"to":"voterabcdef2","quantity":"100000000.0000 EOS","memo":"issue"}' -p eosio
+$./cleos push action eosio.token issue '{"to":"voterabcdef3","quantity":"100000000.0000 EOS","memo":"issue"}' -p eosio
 ```
 ### 10.锁定代币
 ```
-$./cleos system delegatebw voter voter '25000000.0000 EOS' '25000000.0000 EOS' --transfer
-$./cleos system delegatebw voter1 voter1 '50000000.0000 EOS' '50000000.0000 EOS' --transfer
-$./cleos system delegatebw voter2 voter2 '50000000.0000 EOS' '50000000.0000 EOS' --transfer
+$./cleos system delegatebw voterabcdef1 voterabcdef1 '25000000.0000 EOS' '25000000.0000 EOS' --transfer
+$./cleos system delegatebw voterabcdef2 voterabcdef2 '50000000.0000 EOS' '50000000.0000 EOS' --transfer
+$./cleos system delegatebw voterabcdef3 voterabcdef3 '50000000.0000 EOS' '50000000.0000 EOS' --transfer
 ```
 ### 11.注册bp
 ```
@@ -87,13 +87,13 @@ $./cleos system regproducer bp2 EOS5JaXkrizggfLXoQ5qACvZJVCheJdR3ipKJk6pnF7o5N5u
 ```
 ### 12.投票
 ```
-$./cleos system voteproducer prods voter bp1
-$./cleos system voteproducer prods voter1 bp1
-$./cleos system voteproducer prods voter2 bp1
+$./cleos system voteproducer prods voterabcdef1 bp1
+$./cleos system voteproducer prods voterabcdef2 bp1
+$./cleos system voteproducer prods voterabcdef3 bp1
 
-$./cleos system voteproducer prods voter bp2
-$./cleos system voteproducer prods voter1 bp2
-$./cleos system voteproducer prods voter2 bp2
+$./cleos system voteproducer prods voterabcdef1 bp2
+$./cleos system voteproducer prods voterabcdef2 bp2
+$./cleos system voteproducer prods voterabcdef3 bp2
 ```
 
 **当票数超过150MEOS的时候，才可以产块**
