@@ -48,6 +48,9 @@ cd  build/unittests
 cd  build/programs/nodeos
 ./nodes 
 ```
+eosio节点运行的block数据默认的位置：~/.local/share/eosio/nodeos/data/
+
+eosio节点的钱包默认路径~/eosio-wallet
 ### 6.cleos 客户端增加了两个命令multising 和system
 
 ```
